@@ -1,0 +1,163 @@
+/* GoFood Home Page Styles */
+:root {
+  --gof-primary: #FF6B6B;
+  --gof-accent: #FF8E53;
+  --gof-dark: #2D3436;
+  --gof-light: #F5F6FA;
+}
+
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero Section */
+.gof-hero {
+  background: linear-gradient(135deg, var(--gof-primary) 0%, var(--gof-accent) 100%);
+  color: #fff;
+  padding: 3rem 1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.gof-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.gof-sub {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.95;
+}
+
+.gof-desc {
+  font-size: 1rem;
+  opacity: 0.85;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 1.8rem;
+  color: whitesmoke;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+/* Restaurant Card (non-white background) */
+.restaurant-card,
+.home-page .card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  /* updated card background: soft warm cream */
+  background: linear-gradient(180deg, #fffaf6 0%, #fff4f0 100%);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  cursor: pointer;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-8px);
+  box-shadow: wheatsmoke(255, 107, 107, 0.12);
+}
+
+.restaurant-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.restaurant-card .card-title,
+.home-page .card .card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: blue; /* clear, dark title */
+  margin-bottom: 0.45rem;
+}
+
+.restaurant-card .card-text,
+.home-page .card .card-text {
+  color: blueviolet; /* readable body text */
+}
+
+.restaurant-card .cuisine,
+.home-page .card .cuisine {
+  font-size: 0.9rem;
+  color: #b36b4b; /* warm accent */
+  margin-bottom: 0.75rem;
+}
+
+/* Total price badge inside card (white text on primary color) */
+.total-price {
+  display: inline-block;
+  background: var(--gof-primary);
+  color: #ffffff;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.restaurant-card .cuisine {
+  font-size: 0.9rem;
+  color: #b36b4b; /* warm accent for cuisine label */
+  margin-bottom: 0.75rem;
+}
+
+.restaurant-card .rating {
+  font-size: 0.95rem;
+  color: var(--gof-primary);
+  font-weight: 700;
+}
+
+/* Main Container */
+main {
+  flex: 1;
+  background: var(--gof-light);
+}
+
+/* Footer Spacing */
+footer {
+  margin-top: auto;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .gof-title {
+    font-size: 2rem;
+  }
+
+  .gof-sub {
+    font-size: 1.1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .restaurant-card img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 576px) {
+  .gof-hero {
+    padding: 2rem 1rem;
+  }
+
+  .gof-title {
+    font-size: 1.6rem;
+  }
+
+  .gof-sub {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+}
